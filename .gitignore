@@ -1,0 +1,4 @@
+# Ignore all virtual environment folders named "venv"
+venv/
+*/venv/
+**/venv/
